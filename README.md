@@ -2,8 +2,6 @@
 
 Zed's One, Ayu and Gruvbox themes, converted for [T3 Code](https://github.com/pingdotgg/t3code). The colors come straight from Zed's theme files. T3 Code's layout is unchanged.
 
-![One Dark](screenshots/one-dark.png)
-
 | File | Modes |
 |---|---|
 | `zed-one.json` | dark, light |
